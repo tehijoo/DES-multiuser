@@ -1,6 +1,6 @@
 # Tugas DES Multiuser
 
-### Anggota Kelompok 6
+### Anggota Kelompok
 |    NRP     |      Nama      |
 | :--------: | :------------: |
 | 5025231041 | Amelia Nova Safitri |
